@@ -1,4 +1,4 @@
-# DOMINATING SET ALGORITHM     
+   
 Input:Arraylist listofsets and linkedhashset solutionset      
 Output:Arraylist of Dominating sets             
 class Dominating(object):           
